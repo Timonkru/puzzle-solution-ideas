@@ -30,7 +30,6 @@ Every script starts with a short description, checks its own result and stops wi
 ## How we work
 
 - We only take puzzles without a published solution.
-- For contests that are still open, we wait until submissions are closed.
 - A step that comes from somebody else is named and linked.
 - We say what we checked and what stays open.
 
