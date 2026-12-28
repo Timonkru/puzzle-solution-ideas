@@ -12,6 +12,7 @@ Each idea goes online before the official answer is out, so some of them may tur
 |---|---|---|---|
 | [Jane Street, December 2026: Shadowboxing](jane-street/2026-12-shadowboxing/) | GOOD-BYE, LEADERBOARD! | 28 Dec 2026 | not confirmed yet |
 | [Fiddler on the Proof, 18 December 2026: two puzzles about 2027](fiddler/2026-12-18-ringing-in-2027/) | 3 holes, and 20 primes on a dodecahedron | 28 Dec 2026 | not confirmed yet |
+| [IBM Ponder This, December 2026: Big Fish](ibm-ponder-this/2026-12-big-fish/) | a row with 30 champions, bonus 217,962,319,872 | 28 Dec 2026 | not confirmed yet |
 
 Status is one of: not confirmed yet, right, partly right, wrong.
 
